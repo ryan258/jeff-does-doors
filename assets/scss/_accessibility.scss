@@ -22,3 +22,21 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 
 .site-header__brand-group { flex-shrink: 0; }
 .site-header__review-label { display: block; color: var(--gold); font-size: 10px; margin-top: 4px; }
+
+/* Let a longer brand wrap without pushing the mobile Menu off screen. */
+@media (max-width: 1100px) {
+  .site-header__brand-group { flex: 1 1 0; min-width: 0; }
+  .site-header__brand-group .brand { display: flex; max-width: 100%; }
+  .site-header__brand-group .brand__mark { flex: 0 0 auto; }
+  .site-header__brand-group .brand__copy { min-width: 0; overflow-wrap: anywhere; }
+  .site-header__mobile-nav { flex: 0 0 auto; }
+}
+
+/* Inner-page content follows the mobile header's actual wrapped height. */
+@media (max-width: 760px) {
+  .page:not(.page--home) > .promo-bar { position: relative; }
+  .page:not(.page--home) .site-header { position: relative; top: auto; background: var(--walnut); }
+  .page:not(.page--home) .site-header__inner { flex-wrap: wrap; row-gap: 8px; padding-block: 12px; }
+  .page:not(.page--home) .site-header__brand-group { flex-basis: auto; }
+  .page:not(.page--home) .page-hero { padding-top: 0; }
+}
