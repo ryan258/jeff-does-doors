@@ -34,7 +34,7 @@ Use locality-specific landing pages only when the contractor has distinct servic
 
 Lead with the work and the customer's desired outcome. Explain the important uncertainty, show evidence, describe what happens next, then ask for the smallest useful action. Keep urgent visitors' phone path visible when a real number exists. Use optional form detail to help qualification without making a long questionnaire the only contact route.
 
-Example draft for the barn-door specialization: “Plan your door with the opening in view. Tell us where it goes and whether you are adding a door, replacing one, or fixing how an existing one slides. We can use that to identify the next questions.” The owner must review any promise about what the contractor will do. Avoid unsupported response times, guaranteed prices, years of experience or outcomes.
+Example draft for the barn-door specialization: “Plan your door with the opening in view. Tell us where it goes and whether you are adding a door, replacing one, or fixing how an existing one slides. We can use that to identify the next questions.” The proposed commercial campaign line is **“A sliding door that fits the room”** with the primary action **“Tell Jeff about your door”** (see [brand copy kit](brand/copy-kit.md) and [positioning and voice](brand/positioning-and-voice.md)). The owner must review any promise about what the contractor will do. Avoid unsupported response times, guaranteed prices, years of experience or outcomes.
 
 Service pages now expose service-specific questions, cost factors and a contextual message. Replace generic sample details with the contractor's actual exclusions, process and proof. The form preserves the selected service and starts unspecified for general inquiries.
 

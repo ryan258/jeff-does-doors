@@ -1,5 +1,21 @@
 # Verification and remaining acceptance
 
+## Commercial brand kit, mobile header wrapping, and agent cleanup — November 14, 2026
+
+Added the proposed commercial brand and marketing kit in `docs/brand/`, mobile header wrapping rules in `assets/scss/_accessibility.scss`, and cleaned agent configuration files.
+
+Observations and checks:
+
+- **Brand and marketing kit**: Complete owner review deliverables placed in `docs/brand/`: 7-page printable brand book PDF (`jeff-does-doors-brand-book.pdf`), owner review sheet (`jeff-review-sheet.pdf`), Python build script (`build-brand-book.py`), editable HTML/CSS collateral proofs (`collateral.html`, `collateral.css`), vector SVG and transparent PNG logo exports across five variants (light, dark, black, white, roundel), local fonts with open-source licenses (Jost, Newsreader), positioning and voice guidelines (`positioning-and-voice.md`), market SWOT analysis (`swot.md`), 90-day marketing plan (`marketing-plan.md`), and marketing copy kit (`copy-kit.md`). The brand book build script runs independently and does not affect the Hugo site build pipeline.
+- **Mobile header wrapping & navigation preservation**: Updated `assets/scss/_accessibility.scss` with two responsive breakpoints:
+  - At or below 1100px: `.site-header__brand-group` takes `flex: 1 1 0; min-width: 0;` and `.brand__copy` applies `overflow-wrap: anywhere;`, while `.site-header__mobile-nav` remains `flex: 0 0 auto;`. This ensures a longer brand headline wraps cleanly without pushing the mobile navigation button off-screen.
+  - At or below 760px on inner pages (`.page:not(.page--home)`): the header takes relative positioning and `flex-wrap: wrap; row-gap: 8px;`, with `.page-hero` top padding reset to `0` so content flows naturally beneath the wrapped mobile header.
+- **Agent configuration & GitNexus retirement**: Deleted obsolete `.claude/skills/gitnexus-*` skill files and removed GitNexus MCP/CLI references from `AGENTS.md` and `CLAUDE.md`. Replaced with explicit instructions to trace affected imports, callers, routes, templates, and focused tests using native repository searches and source reads.
+- **Local deterministic gates**: `git diff --check` reported zero whitespace errors. `python3 scripts/feature_docs.py --check` passed with no discrepancies. No submodules exist in this repository (`git submodule status` returned empty and `.gitmodules` is absent).
+- **Pending verification**: Automated test suites and staging checks remain owner-run via `bash scripts/verify-local.sh`. Full device testing of the brand collateral and physical print checks remain owner tasks.
+
+Owner verification command: `bash scripts/verify-local.sh`. Local changes are bundled into logically grouped commits per Ryan's explicit delegation. No push, deployment, or publication performed.
+
 ## Enquiry through aftercare guide expansion — October 13, 2026
 
 Added eight contractor partials, guide fixtures and contracts, task links, namespaced responsive styles, and wrapper allowlist entries. The guide now renders 42 specimens, including 32 contractor components. These eight have guide placements only; the existing 24 visitor placements retain their independent copy.

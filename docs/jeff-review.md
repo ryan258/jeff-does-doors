@@ -41,6 +41,7 @@ Local verification is not owner content approval. Production release remains gua
 6. The local single-opening survey, shared inquiry contract, optional intake recovery and release provenance work were added; October 3 owner-run results are preserved in the verification record.
 7. The October 12 library and character pass added 28 guide specimens, integrated all 18 contractor components across 12 visitor routes, refined mobile layouts and shortened the Jeff/Doreen/Lenny copy. The preview now deliberately includes fictional crew and reviews, with visible disclosures.
 8. Three optional character notes appear on Home, Gallery and About. The final review reconnected FAQ guidance/delivery answers to their shared sources and corrected the generated feature-menu description. The current complete regression run remains owner-run.
+9. A proposed commercial brand and marketing kit was compiled in `docs/brand/README.md` (November 12, 2026), providing an owner review packet: brand book PDF, editable collateral proofs, vector logo family, positioning and voice, SWOT analysis, 90-day plan, and copy kit. Mobile accessibility styles were updated in `assets/scss/_accessibility.scss` to allow long brand headers to wrap without displacing mobile navigation.
 
 ## Next action
 

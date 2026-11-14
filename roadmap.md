@@ -53,6 +53,27 @@ The source review and local staging compilation are complete. Current automated 
 - Integrated into publication source policy via `data/publishing.json`.
 - Authored regressions in `tests/test_next_openings.py` covering placement with gallery disabled, accessible labels/disclosures, subpath URLs, and publication inventory. Execution remains owner-run.
 
+## Implemented — commercial brand and marketing kit (owner review)
+
+- Proposed commercial direction compiled in `docs/brand/`: 7-page printable brand book PDF (`jeff-does-doors-brand-book.pdf`) and build script (`build-brand-book.py`).
+- Positioning and voice guide (`positioning-and-voice.md`) establishing interior sliding barn-door focus, campaign line “A sliding door that fits the room”, and primary CTA “Tell Jeff about your door”.
+- Visual identity standards (`visual-identity.md`) with 5 logo variants (light, dark, black, white, roundel) in vector SVG and transparent PNG, typography pairing (Jost and Newsreader), and sRGB palette.
+- Editable HTML/CSS collateral proofs (`collateral.html`, `collateral.css`) for business cards, project handout, social feed/story, estimate cover, and vehicle/signage panels.
+- Market landscape and SWOT analysis (`swot.md`) with 12 prioritized findings and 4 strategic go/no-go decisions.
+- 90-day marketing plan (`marketing-plan.md`) with campaign phases, lead-handling priorities, channel matrix, and performance template (`campaign-review.md`).
+- Multi-channel copy kit (`copy-kit.md`) covering search metadata, Google Business Profile, partner outreach, and customer notifications.
+- Single-page owner review sheet (`jeff-review-sheet.pdf`) for decision sign-off.
+
+## Implemented — mobile header wrapping and navigation isolation
+
+- Responsive media query in `assets/scss/_accessibility.scss` for viewports <= 1100px: `.site-header__brand-group` takes `flex: 1 1 0; min-width: 0;` with `overflow-wrap: anywhere;` on `.brand__copy`, preventing longer brand names from displacing the mobile navigation button off-screen.
+- Responsive inner-page rule at <= 760px: `.site-header` switches to relative positioning with flex-wrap and row-gap, with `.page-hero` top padding reset to `0` so page hero content follows natural wrapped header height without clipping.
+
+## Implemented — retired GitNexus code-intelligence tooling
+
+- Cleaned `.claude/skills/` of GitNexus skill files (`gitnexus-cli`, `gitnexus-debugging`, `gitnexus-exploring`, `gitnexus-guide`, `gitnexus-impact-analysis`, `gitnexus-refactoring`).
+- Replaced generated GitNexus instruction blocks in `AGENTS.md` and `CLAUDE.md` with clean instructions to trace affected imports, callers, routes, templates, and focused tests using native repository searches and source reads.
+
 ## Next: current regression run and remaining acceptance
 
 Run `bash scripts/verify-local.sh` and review its output against the exact working-tree or committed revision checked. Native Chrome 200%/400% and keyboard checks now cover the six paperwork specimens and placements; the resulting focus-overlap and status-column fixes are implemented locally. The single-page brief and survey now also have bounded native 200%/400% checks and corrected result/error focus; see the verification record for the exact interactions observed. Extend coverage to wider choices/disclosures, the optional brief wizard, save/restore, re-import, clipboard and print, and complete no-JavaScript, forced-colors, reduced-motion and screen-reader checks. Trial a real opening and check export/re-import and print. See [verification](docs/verification.md) for observed browser evidence and unperformed checks.

@@ -37,7 +37,7 @@ Direct indexable production Hugo builds are blocked. The release command first v
 - `site.js`: independent feature initialization over a small shared lookup scope; failures are isolated per feature and covered by an empty-document smoke test; no arbitrary POST integration.
 - `contractor-choices.js`: independently enhances native radio/panel groups; validates mappings before hiding fallback content, preserves restored choices and has no network or storage behavior.
 - `style-guide.js`: catalogue-only search, family filters, fragment recovery and copy/failure feedback.
-- SCSS partials: `_modern.scss` owns the mobile header/hero layout; `_survey.scss` owns survey styles. `_contractor.scss`, `_style-guide.scss`, `_easter-eggs.scss`, and `_next-openings.scss` are imported after those shared layers.
+- SCSS partials: `_modern.scss` owns the mobile header/hero layout; `_survey.scss` owns survey styles; `_accessibility.scss` owns focus-visible outlines, mobile brand-group wrapping rules (preventing navigation displacement up to 1100px), and inner-page relative header flow up to 760px. `_contractor.scss`, `_style-guide.scss`, `_easter-eggs.scss`, and `_next-openings.scss` are imported after those shared layers.
 
 ## Component library and visitor composition
 
@@ -56,6 +56,8 @@ The visitor component dataset is an explicit publication core source; rendering 
 ## Assets and environments
 
 Source images are mounted into Hugo's asset pipeline to generate responsive variants. Browser JavaScript and CSS use content-fingerprinted URLs. Original images remain available for no-JavaScript gallery links and enlarged views.
+
+The proposed commercial brand and marketing kit lives in `docs/brand/` as an owner review package (brand book PDF, editable HTML/CSS collateral proofs, vector/PNG logo family, typography, positioning, market SWOT, 90-day plan, and copy kit). It is decoupled from Hugo site compilation and retained for owner review before public adoption.
 
 Staging: selected client features, noindex/nofollow, no sitemap or RSS. These controls do not provide privacy or access control.
 

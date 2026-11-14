@@ -62,7 +62,9 @@ The source master is unchanged. This repository has its own GitHub Pages staging
 | `assets/js/contractor-choices.js`, `assets/js/style-guide.js` | Independent choice controls and guide-only filtering/clipboard behavior |
 | `layouts/partials/easter-egg.html`, `assets/scss/_easter-eggs.scss` | Three optional Jeff-profile character notes |
 | `assets/scss/_modern.scss` | Modern design system, component layouts, and responsive styling |
+| `assets/scss/_accessibility.scss` | Focus outlines, mobile brand header wrapping, and inner-page header layout |
 | `assets/scss/_doors.scss` | Client refinements & CSS wood texture overlays over shared foundations |
+| `docs/brand/` | Commercial brand and marketing kit (brand book, collateral proofs, logos, 90-day plan, SWOT, copy kit) |
 | `hugo.toml`, `hugo-launch.toml` | Broad parody preview defaults and a separate minimal launch selection |
 | `assets/contracts/brief-schema.json` | Shared Hugo/browser/server inquiry choices and limits |
 | `data/door-guidance.json`, `layouts/partials/faq-answer.html` | Shared product-specific measurement guidance and FAQ answer resolution |
@@ -72,6 +74,8 @@ The source master is unchanged. This repository has its own GitHub Pages staging
 | `data/evidence.json` | Revision-bound approvals, currently empty |
 
 Start with [the review and restart note](docs/jeff-review.md), [current status](docs/improvement-status.md), and [roadmap](roadmap.md).
+
+For the proposed commercial brand, see the [brand and marketing kit](docs/brand/README.md). It includes the brand book, editable artwork and collateral, positioning and voice, market SWOT, and a 90-day marketing plan for owner review.
 
 
 ## Focused validation

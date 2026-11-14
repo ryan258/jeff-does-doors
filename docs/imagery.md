@@ -44,6 +44,14 @@ The local Hugo preview was visually reviewed at desktop, 390px, and 320px viewpo
 
 The active door specialty selects `barn-door-walnut.webp` in `data/specialties.yaml`; the homepage and social-image fallback resolve that selection. The Gallery finish selector and project-story component reuse existing illustrations. Finish choices show different design concepts, not exact recolors or purchasable product configurations. The About roster uses decorative text initials rather than implied staff photographs. No additional raster assets were created for the component, mobile, copy or Easter-egg passes.
 
+## Brand and marketing kit assets — November 12, 2026
+
+The commercial brand kit in `docs/brand/assets/` provides vector and raster identity assets for owner review, decoupled from the website's static image pipeline:
+
+- **Logos (`docs/brand/assets/logos/`)**: Five brand mark variations in vector SVG and transparent PNG formats: `jeff-does-doors-light`, `jeff-does-doors-dark`, `jeff-does-doors-black`, `jeff-does-doors-white`, and `jeff-does-doors-roundel`. All SVG typography is outlined for standalone viewing without font dependencies.
+- **Fonts (`docs/brand/assets/fonts/`)**: TrueType fonts Jost and Newsreader, including open-source SIL OFL licenses (`OFL-Jost.txt`, `OFL-Newsreader.txt`).
+- **Collateral concept imagery (`docs/brand/assets/images/`)**: Copy of `next-sculpted-oak-960.webp` for social feed and project handout mockups, clearly labeled as an AI concept.
+
 ## Original hero illustration and retained provenance
 
 - Asset: `static/images/barn-door-illustration.webp` (1536×1024, 123 KB).

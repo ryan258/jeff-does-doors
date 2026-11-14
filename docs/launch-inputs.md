@@ -6,10 +6,11 @@ The current broad preview is a parody with fictional crew, reviews, project stud
 
 ## First decision
 
-Confirm whether Jeff supplies/builds doors, installs supplied doors, or both. Then confirm the public contact, business identity and actual coverage; the current copy has no confirmed town list.
+Confirm whether Jeff supplies/builds doors, installs supplied doors, or both. Then confirm the public contact, business identity and actual coverage; the current copy has no confirmed town list. The [brand and marketing kit](brand/README.md) provides proposed commercial positioning ("A sliding door that fits the room") and voice, logo family, marketing plan, and copy templates awaiting this decision.
 
 ## Minimal launch checklist
 
+- [ ] Review the proposed commercial direction in the [brand and marketing kit](brand/README.md).
 - [ ] Real contact details and production HTTPS domain in the selected profile/launch overlay.
 - [ ] Confirm `coverageConfirmed`, town/state/county records, public-address permission, normal SMS capability, separate emergency SMS capability, hours and `contactResponse`.
 - [ ] Guides have real publication/review dates, named authors and reviewers.
