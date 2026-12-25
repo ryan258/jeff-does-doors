@@ -1,5 +1,4 @@
 """Focused regressions. Synthetic approvals are confined to temporary fixtures."""
-import copy
 import datetime
 import hashlib
 import json
