@@ -289,7 +289,9 @@ class SiteComponentTests(unittest.TestCase):
         cases = (
             ('contact-delivery', 'contactEmail="fixture@example.org"\n',
              'use a contact option to send it through your own messaging app'),
-            ('online-delivery', '[params.intake]\nenabled=true\nenvironment="preview"\n',
+            # Every field intake-config.html requires, as in test_intake_policy.py.
+            ('online-delivery', '[params.intake]\nenabled=true\nenvironment="preview"\nsiteKey="fixture-real-key"\n'
+             'consentVersion="v1"\nretentionNotice="Synthetic test retention notice."\n',
              'Only a confirmed receipt means the request was saved'),
         )
         for name, params, message in cases:
